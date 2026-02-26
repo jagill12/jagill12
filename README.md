@@ -10,6 +10,10 @@ I began programming while completing my Biology degree and fully transitioned in
 
 My professional goal is to work as a **Bioinformatics Scientist** building scalable analytical tools and data-driven systems, with continued growth in full-stack and applied machine learning engineering.
 
+---
+
+**Core Technologies:**  
+Python • R • C • SQL • JavaScript • React • Linux • RNA-seq Analysis • Machine Learning • Data Visualization
 <!--
 **jagill12/jagill12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
