@@ -1,14 +1,15 @@
-## Hi there 👋
+##Hi there 👋
 
-Hello, my name is John Gill and I'm a graduate of Bioinformatics from Northeastern University. I received my Master's in the spring of 2025, and this Github profile displays the projects I've built since starting that -- some for school, some for
-personal passion projects, and a pipeline I developed for an internship where I sequenced 60 mouse samples for bulk RNA sequencing and differential gene expression between genotype groups.
+I'm John Gill — a Bioinformatics graduate from Northeastern University (M.S., Spring 2025) focused on the intersection of computational biology and software engineering.
 
-I began my coding journey in a C coding course I took in the fall of 2017 while studying to get my Bachelor's in Biology. While I would develop small scripts here and there after then, I wouldn't continue that journey again until January of 
-2023 when I first began as a student with Northeastern. My status with the college started off as a "special student" in that time, to pass the Intro to Computer Science course, prove I was capable of doing Bioinformatics, and officially be enrolled in the Bioinformatics program.
+This GitHub profile showcases projects spanning academic research, personal development, and applied engineering work. During my graduate internship, I designed and implemented a bulk RNA-seq analysis pipeline processing 60 mouse samples to perform differential gene expression analysis across genotype groups.
 
-The languages I mostly work in are Python, R, and C, with some experience with SQL querying, HTML, CSS, and Javascript -- as is apparent in my online "BMI Calculator" repository.
+My work combines biological data analysis with modern software development practices. I primarily work in **Python, R, and C**, with additional experience in **SQL, JavaScript, HTML/CSS**, and frontend application development (see the BMI Calculator & Tracker project).
 
-My goal is to become a Bioinformatics Scientist with a Fullstack Software Engineering adjacency. I have learned and practiced the foundational principles of developing and training ML models, and as such I am gearing my career path to follow in that suit.
+I began programming while completing my Biology degree and fully transitioned into computational work during my graduate studies, where I developed strong foundations in algorithms, data analysis pipelines, and machine learning workflows.
+
+My professional goal is to work as a **Bioinformatics Scientist** building scalable analytical tools and data-driven systems, with continued growth in full-stack and applied machine learning engineering.
+
 <!--
 **jagill12/jagill12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
