@@ -3,12 +3,12 @@
 Hello, my name is John Gill and I'm a graduate of Bioinformatics from Northeastern University. I received my Master's in the spring of 2025, and this Github profile displays the projects I've built since starting that -- some for school, some for
 personal passion projects, and a pipeline I developed for an internship where I sequenced 60 mouse samples for bulk RNA sequencing and differential gene expression between genotype groups.
 
-I began my coding journey in a C coding course I took in the fall of 2017 while studying to get my Bachelor's in Biology. While I would develop small scripts here and there after that time, I wouldn't continue that journey again until January of 
+I began my coding journey in a C coding course I took in the fall of 2017 while studying to get my Bachelor's in Biology. While I would develop small scripts here and there after then, I wouldn't continue that journey again until January of 
 2023 when I first began as a student with Northeastern. My status with the college started off as a "special student" in that time, to pass the Intro to Computer Science course, prove I was capable of doing Bioinformatics, and officially be enrolled in the Bioinformatics program.
 
 The languages I mostly work in are Python, R, and C, with some experience with SQL querying, HTML, CSS, and Javascript -- as is apparent in my online "BMI Calculator" repository.
 
-My goal is to become a Bioinformatics Scientist with a fullstack Software Engineering adjacency. I have learned and practiced the foundational principles of developing and training ML models, and as such I am gearing my career path to follow in that suit.
+My goal is to become a Bioinformatics Scientist with a Fullstack Software Engineering adjacency. I have learned and practiced the foundational principles of developing and training ML models, and as such I am gearing my career path to follow in that suit.
 <!--
 **jagill12/jagill12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
