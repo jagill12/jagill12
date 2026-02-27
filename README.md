@@ -5,7 +5,7 @@ Bioinformatics Scientist & Software Engineer focused on computational biology, d
 ---
 
 ## What I Work On
-- Bulk RNA-seq analysis pipelines
+- Bulk and single-cell RNA-seq analysis pipelines
 - Differential gene expression workflows
 - Scientific data visualization
 - Full-stack analytical tools
