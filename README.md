@@ -28,12 +28,17 @@ https://bmi-tracker.vercel.app
 ## Tech Stack
 
 **Languages**
+
 Python • R • C • JavaScript • SQL
 
+
 **Data & Bioinformatics**
+
 RNA-seq • DESeq2 • Salmon • Statistical Modeling • ML Foundations
 
+
 **Software & Tools**
+
 React • Vite • Tailwind • Linux • Git • Docker (learning)
 
 ---
